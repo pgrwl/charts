@@ -3,6 +3,16 @@ entries:
   pgrwl:
   - apiVersion: v2
     appVersion: 1.0.38
+    created: "2026-05-29T13:38:33.467561144Z"
+    description: Cloud-native continuous backup for PostgreSQL
+    digest: 1677101b6ab7671e560ff45bf3c821d8d10306db949f36e2dd727c3149efb1b7
+    name: pgrwl
+    type: application
+    urls:
+    - pgrwl-0.0.21.tgz
+    version: 0.0.21
+  - apiVersion: v2
+    appVersion: 1.0.38
     created: "2026-05-23T04:38:26.798620647Z"
     description: Cloud-native continuous backup for PostgreSQL
     digest: 8768a3b37417a09d7e12837c4a788eb5e6c2850cb7501fc9d7673e9a75392d0d
@@ -111,4 +121,4 @@ entries:
     urls:
     - pgrwl-0.0.8.tgz
     version: 0.0.8
-generated: "2026-05-29T13:32:06.912886352Z"
+generated: "2026-05-29T13:38:33.467599721Z"
